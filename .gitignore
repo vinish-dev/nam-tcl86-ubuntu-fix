@@ -1,0 +1,18 @@
+# Build outputs & object files
+*.o
+nam
+nam-working
+core
+core.*
+
+# Autoconf / Configure generated files
+Makefile
+autoconf.h
+config.cache
+config.log
+config.status
+
+# Generated source & runtime files
+gen/
+lib/
+.nam-port
